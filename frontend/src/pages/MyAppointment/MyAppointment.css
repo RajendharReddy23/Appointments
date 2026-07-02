@@ -1,0 +1,149 @@
+/* ===== My Appointments Page ===== */
+.my-appointments-page {
+  padding: 1.25rem 0;
+}
+
+.my-appointments-heading {
+  padding-bottom: 12px;
+  margin-top: 48px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #3f3f46;
+  border-bottom: 1px solid #e4e4e7;
+  margin-bottom: 0;
+}
+
+.appointments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 8px;
+}
+
+/* Single appointment row */
+.appointment-row {
+  display: grid;
+  grid-template-columns: 128px 1fr auto;
+  gap: 16px;
+  align-items: start;
+  padding: 16px 0;
+  border-bottom: 1px solid #e4e4e7;
+  transition: background 0.15s ease;
+}
+
+.appointment-row:last-child {
+  border-bottom: none;
+}
+
+.appointment-row:hover {
+  background: #fafafa;
+  border-radius: 8px;
+}
+
+/* Doctor image */
+.appointment-doctor-img {
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #eef2ff;
+  flex-shrink: 0;
+}
+
+/* Doctor details */
+.appointment-doctor-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.875rem;
+}
+
+.appointment-doctor-name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.appointment-doctor-speciality {
+  font-size: 0.78rem;
+  color: #71717a;
+}
+
+.appointment-address-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #3f3f46;
+  margin-top: 8px;
+}
+
+.appointment-address-line {
+  font-size: 0.78rem;
+  color: #71717a;
+}
+
+.appointment-datetime {
+  font-size: 0.78rem;
+  color: #71717a;
+  margin-top: 8px;
+}
+
+.appointment-datetime span {
+  font-weight: 600;
+  color: #3f3f46;
+}
+
+/* Action buttons */
+.appointment-actions {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 8px;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.appointment-btn {
+  min-width: 180px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  background: transparent;
+  color: #52525b;
+  cursor: pointer;
+  font-size: 0.82rem;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.appointment-btn.pay:hover {
+  background: #5f6fff;
+  color: white;
+  border-color: #5f6fff;
+}
+
+.appointment-btn.cancel:hover {
+  background: #ef4444;
+  color: white;
+  border-color: #ef4444;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .appointment-row {
+    grid-template-columns: 1fr;
+  }
+
+  .appointment-doctor-img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .appointment-actions {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .appointment-btn {
+    min-width: 140px;
+  }
+}
