@@ -135,3 +135,4 @@ You will need three terminal instances to run all services:
 * **Doctor Access:**
   * Created via the Admin panel under "Add Doctor".
   * Default testing password for generated doctors: `doctor123`
+"# doc_appointment" 
